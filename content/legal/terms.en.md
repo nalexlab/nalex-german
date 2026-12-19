@@ -33,13 +33,13 @@ For group courses with a fixed start date, the teaching hours, dates, content, p
 
 Once the booking has been confirmed, the agreed dates apply. If NALEX cancels a confirmed course or fails to provide an agreed service, customers retain their statutory rights, including reimbursement for services not provided. An alternative date becomes binding only by mutual agreement.
 
-### 2.3 B1+ Conversation with Flexible Entry
+### 2.3 B1+ Conversation and Speaking Exam Preparation
 
-B1+ Conversation takes place online on Saturdays from 11:00 to 12:30. Participants may join on a Saturday after registering, subject to availability. Each booking covers four consecutive Saturdays and eight teaching units of 45 minutes each. The four sessions must take place on consecutive Saturdays. Participants cannot freely select individual sessions or spread them across different weeks. For courses starting from 1 January 2027, the course fee is €59 incl. 19% VAT and the stated materials. For bookings already agreed, the confirmed total price applies. The first session date is confirmed before the contract is concluded. The booking ends after the fourth agreed session, without automatic renewal. Participation for another four weeks requires a new booking.
+B1+ Conversation and Speaking Exam Preparation takes place online on Saturdays from 11:00 to 13:15. The start date is agreed before the contract is concluded, subject to availability after registration. Each booking covers four consecutive Saturdays and twelve teaching units of 45 minutes each. The four sessions must take place on consecutive Saturdays. Participants cannot freely select individual sessions or spread them across different weeks. The course fee is €89 incl. 19% VAT and the stated materials. For bookings already agreed, the confirmed total price applies. The first session date is confirmed before the contract is concluded. The booking ends after the fourth agreed session, without automatic renewal. Participation for another four weeks requires a new booking.
 
 ### 2.4 Individual Technical German Training
 
-Individual online technical language training is intended for engineers and technical professionals. It comprises twelve teaching units of 45 minutes each, delivered in six sessions of 90 minutes, generally once a week over six weeks. The start date and session dates are agreed individually before the contract is concluded. Learning priorities are defined according to the participant's technical field and agreed language objectives. For training starting from 1 January 2027, the total fee is €599 incl. 19% VAT and teaching materials. For bookings already agreed, the confirmed total price applies. The package ends when the agreed training has been delivered; it does not renew automatically.
+Individual online technical language training is intended for engineers and technical professionals. It comprises twelve teaching units of 45 minutes each, delivered in six sessions of 90 minutes, generally once a week over six weeks. The start date and session dates are agreed individually before the contract is concluded. Learning priorities are defined according to the participant's technical field and agreed language objectives. The total fee is €599 incl. 19% VAT and teaching materials. For bookings already agreed, the confirmed total price applies. The package ends when the agreed training has been delivered; it does not renew automatically.
 
 ### 2.5 Other Course Formats
 
@@ -95,7 +95,7 @@ Consumers have a statutory right of withdrawal where provided by law, as explain
 
 ### 6.2 Voluntary Cancellation of Group Courses
 
-A confirmed group course booking may be cancelled free of charge up to seven calendar days before the individually confirmed first session. Fees already paid will be refunded in full. This also applies to B1+ Conversation; the confirmed first Saturday is the relevant date. There is no additional contractual right to free cancellation after this deadline. Statutory rights remain unaffected. Rescheduling to another course may be agreed individually.
+A confirmed group course booking may be cancelled free of charge up to seven calendar days before the individually confirmed first session. Fees already paid will be refunded in full. This also applies to B1+ Conversation and Speaking Exam Preparation; the confirmed first Saturday is the relevant date. There is no additional contractual right to free cancellation after this deadline. Statutory rights remain unaffected. Rescheduling to another course may be agreed individually.
 
 ### 6.3 Rescheduling Individual Training Sessions
 

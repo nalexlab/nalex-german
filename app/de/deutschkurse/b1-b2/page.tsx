@@ -1,6 +1,24 @@
 import SpecialFormatPage from "@/components/SpecialFormatPage";
 import { pageMetadata } from "@/lib/seo";
 
-export const metadata=pageMetadata({path:"/de/deutschkurse/b1-b2",locale:"de",title:"Deutsch Konversationskurs B1 online",description:"Deutsch-Konversation online ab B1: vier Wochen regelmäßiges Sprechtraining, samstags von 11:00 bis 12:30 Uhr, 8 UE für 59 € inkl. 19 % MwSt. Flexibler Einstieg nach Anmeldung und Verfügbarkeit."});
+export const metadata=pageMetadata({"path":"/de/deutschkurse/b1-b2","locale":"de","title":"B1 Deutsch Konversation & mündliche Prüfungsvorbereitung online","description":"B1+ Konversation und mündliche Goethe-B1-Prüfungsvorbereitung online: vier Samstage, 12 UE, 89 € inkl. 19 % MwSt., Prüfungssimulation und individuelles Feedback."});
 
-export default function B1Konversation(){return <SpecialFormatPage locale="de" eyebrow="B1+ Konversation · Online" title="B1+ Konversation" intro="Regelmäßiges Sprechtraining für Lernende ab B1, die ihr Deutsch aktiv anwenden und im Gespräch sicherer werden möchten." duration="4 Wochen ab Einstieg" schedule="Samstags von 11:00 bis 12:30 Uhr" units="8 UE à 45 Minuten" price="59 € inkl. 19 % MwSt." purposeTitle="Regelmäßig Deutsch sprechen" purpose="Das Format schafft einen festen wöchentlichen Rahmen für aktive Deutsch-Konversation ab Niveau B1." boundary="Regelmäßiges Sprechtraining mit Fokus auf aktive Anwendung, Wortschatz und Sicherheit im Gespräch. Die Buchung umfasst vier aufeinanderfolgende Samstage. Es erfolgt keine automatische Verlängerung." audienceTitle="Für Lernende ab B1" audience="Geeignet, wenn Sie bereits über B1-Kenntnisse verfügen und kontinuierlich Sprechpraxis sammeln möchten. Der Einstieg ist samstags nach Anmeldung und Verfügbarkeit möglich. Sie benötigen keine Teilnahme an vorherigen Terminen." contentTitle="Der Schwerpunkt" content={["Deutsch regelmäßig aktiv verwenden","Im Gespräch sicherer werden","Sprechpraxis in einem festen Wochenrhythmus"]} included={["Materialien inklusive"]} schema={{name:"B1+ Deutsch-Konversation online",description:"Vierwöchiges Online-Sprechtraining für Lernende ab B1, samstags mit insgesamt 8 Unterrichtseinheiten. Flexibler Einstieg nach Anmeldung und Verfügbarkeit.",price:"59",url:"/de/deutschkurse/b1-b2",workload:"8 UE à 45 Minuten"}}/>;}
+export default function B1Konversation(){return <SpecialFormatPage
+  locale={"de"}
+  eyebrow={"B1+ · Online"}
+  title={"B1+ Konversation & Prüfungstraining"}
+  intro={"Sprechen Sie sicherer Deutsch und bereiten Sie sich gezielt auf das mündliche Modul des Goethe-Zertifikats B1 vor. Trainieren Sie freies Sprechen, strukturierte Antworten und spontane Reaktionen an vier Samstagen mit individuellem Feedback."}
+  duration={"4 Wochen"}
+  schedule={"4 aufeinanderfolgende Samstage · 11:00–13:15 Uhr (deutsche Zeit)"}
+  units={"12 UE à 45 Minuten"}
+  price={"89 € inkl. 19 % MwSt."}
+  purposeTitle={"Sicherer Deutsch sprechen"}
+  purpose={"Trainieren Sie aktive Konversation, aktivieren Sie Ihren Wortschatz, äußern Sie Ihre Meinung und reagieren Sie spontan. Gezielte Korrekturen helfen Ihnen, Deutsch sicherer anzuwenden."}
+  boundary={"Gezielte Vorbereitung auf das mündliche B1-Prüfungsmodul – kein vollständiger B1-Kurs und keine Vorbereitung auf sämtliche Prüfungsmodule. Die externe Prüfung selbst und etwaige Prüfungsgebühren sind nicht enthalten. Das Paket umfasst vier aufeinanderfolgende Samstage ohne automatische Verlängerung."}
+  audienceTitle={"Für wen ist das Training?"}
+  audience={"Für Lernende mit vorhandenen B1-Kenntnissen, die ihre mündliche Kommunikation verbessern oder sich auf die B1-Sprechprüfung vorbereiten möchten. Der Einstiegstermin wird nach Verfügbarkeit vor der Buchung vereinbart."}
+  contentTitle={"Vier Termine"}
+  content={["Termin 1: Gemeinsam planen, Vorschläge machen und diskutieren.","Termin 2: Ein Thema strukturiert präsentieren.","Termin 3: Fragen beantworten und auf Gesprächspartner reagieren.","Termin 4: Mündliche Prüfungssimulation mit individuellem Feedback."]}
+  included={["Unterrichtsmaterialien inklusive"]}
+  schema={{"name":"B1+ Konversation & Prüfungstraining","description":"B1+ Konversation und mündliche Goethe-B1-Prüfungsvorbereitung online: vier Samstage, 12 UE, 89 € inkl. 19 % MwSt., Prüfungssimulation und individuelles Feedback.","price":"89","url":"/de/deutschkurse/b1-b2","workload":"12 UE à 45 Minuten"}}
+/>;}

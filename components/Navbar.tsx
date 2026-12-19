@@ -7,11 +7,11 @@ import { usePathname } from "next/navigation";
 import { localizedPath, type Locale } from "@/lib/locale-routes";
 
 const englishLinks = [
-  ["Home", "/"], ["A2+ Consolidation", "/german-courses/a2"], ["B1+ Conversation", "/german-courses/b1-b2"],
+  ["Home", "/"], ["A2+ Refresher", "/german-courses/a2"], ["B1+ Speaking", "/german-courses/b1-b2"],
   ["Technical German", "/professional-german/technical-german"], ["About", "/#about"], ["Contact", "/#contact"],
 ];
 const germanLinks = [
-  ["Start", "/de"], ["A2+ Vertiefung", "/de/deutschkurse/a2"], ["B1+ Konversation", "/de/deutschkurse/b1-b2"],
+  ["Start", "/de"], ["A2+ Vertiefung", "/de/deutschkurse/a2"], ["B1+ Sprechtraining", "/de/deutschkurse/b1-b2"],
   ["Technisches Deutsch", "/de/deutsch-fuer-den-beruf/technisches-deutsch"], ["Über NALEX", "/de#about"], ["Kontakt", "/de#contact"],
 ];
 

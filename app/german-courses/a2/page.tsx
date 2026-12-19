@@ -1,6 +1,25 @@
 import SpecialFormatPage from "@/components/SpecialFormatPage";
 import { pageMetadata } from "@/lib/seo";
 
-export const metadata=pageMetadata({path:"/german-courses/a2",title:"Online A2 German Refresher Course",description:"Online A2+ German Refresher: practise irregular verbs and subordinate clauses, and prepare for B1. 4 weeks, 24 lessons, €155 incl. 19% VAT, grammar book and materials."});
+export const metadata=pageMetadata({"path":"/german-courses/a2","title":"Online A2 German Refresher & Exam Preparation","description":"A2+ German refresher and Goethe A2 exam preparation online: grammar, listening, reading, writing and speaking. 4 weeks, 24 lessons, €155 incl. 19% VAT, grammar book and materials."});
 
-export default function A2Refresher(){return <SpecialFormatPage locale="en" eyebrow="A2+ Refresher · Online" title="A2+ Refresher" intro="You have already studied German at A2 level but still feel unsure about verb forms or building longer sentences? This course helps you strengthen your grammar systematically and apply it more confidently in speaking and writing." duration="4 weeks" schedule="Monday, Wednesday, Friday · 12:00–13:30" units="24 units of 45 minutes" price="€155 incl. 19% VAT" purposeTitle="Consolidate A2 German" purpose="This format is for learners who have already completed A2 or have equivalent knowledge and want to strengthen it before B1." boundary="Consolidation of grammar, vocabulary and expression at A2 level – as preparation for B1." audienceTitle="For learners with A2 knowledge" audience="Suitable if important structures are not yet secure or if you want to refresh your A2 German before the next level." contentTitle="The focus" content={["Learn and practise irregular verbs systematically using a specially developed learning method.","Build subordinate clauses and use different types of subordinate clauses confidently.","Strengthen grammar through your own sentences, conversations and focused exercises.","Close knowledge gaps and prepare for B1."]} included={["Materials included","A grammar book from an established publisher is included in the course price. You receive your own book to use during the course and keep afterwards."]} emphasizeIncluded schema={{name:"Online A2+ German Refresher",description:"Online A2+ German Refresher: practise irregular verbs and subordinate clauses, and prepare for B1. 4 weeks, 24 lessons, €155 incl. 19% VAT, grammar book and materials.",price:"155",url:"/german-courses/a2",workload:"24 units of 45 minutes"}}/>;}
+export default function A2Refresher(){return <SpecialFormatPage
+  locale={"en"}
+  eyebrow={"A2+ · Online"}
+  title={"A2+ Refresher & Exam Preparation"}
+  intro={"You have already studied German at A2 level but still feel unsure about verb forms or building longer sentences? Consolidate your grammar systematically, apply it in speaking and writing, and prepare for an A2 exam or your next course at B1."}
+  duration={"4 weeks"}
+  schedule={"Monday, Wednesday, Friday · 12:00–13:30"}
+  units={"24 units of 45 minutes"}
+  price={"€155 incl. 19% VAT"}
+  purposeTitle={"Consolidate A2 German"}
+  purpose={"Strengthen your A2 grammar using our learning method for irregular verbs and subordinate clauses. Apply what you learn in spoken and written exercises."}
+  boundary={"Existing A2 knowledge is required. This course consolidates A2 and provides preparation for an external A2 exam; the exam itself and any exam fees are not included. It also helps you prepare for B1."}
+  audienceTitle={"A2 exam preparation"}
+  audience={"Practise listening, reading, writing and speaking tasks based on the Goethe-Zertifikat A2 format, including an exam simulation and feedback on your individual errors."}
+  contentTitle={"The focus"}
+  content={["Learn and practise irregular verbs systematically using a specially developed learning method.","Build subordinate clauses and use different types of subordinate clauses confidently.","Strengthen grammar through your own sentences, conversations and focused exercises.","Practise all four exam skills: listening, reading, writing and speaking.","Exam simulation and individual error analysis."]}
+  included={["Materials included","A grammar book from an established publisher is included in the course price. You receive your own book to use during the course and keep afterwards."]}
+  emphasizeIncluded={true}
+  schema={{"name":"A2+ Refresher & Exam Preparation","description":"A2+ German refresher and Goethe A2 exam preparation online: grammar, listening, reading, writing and speaking. 4 weeks, 24 lessons, €155 incl. 19% VAT, grammar book and materials.","price":"155","url":"/german-courses/a2","workload":"24 units of 45 minutes"}}
+/>;}

@@ -15,7 +15,8 @@ Deutschland
 ### Kontakt
 
 E-Mail: info@nalex-german.de
-Telefon: 0511 901223702
+Telefon: [+49 511 901223702](tel:+49511901223702)
+WhatsApp: [+49 152 0925 0609](https://wa.me/4915209250609)
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 

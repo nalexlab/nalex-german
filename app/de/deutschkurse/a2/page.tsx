@@ -9,7 +9,7 @@ export default function A2Vertiefung(){return <SpecialFormatPage
   title={"A2+ Vertiefung & Prüfungsvorbereitung"}
   intro={"Sie haben bereits Deutsch auf A2-Niveau gelernt, sind aber bei den Verbformen oder beim Bilden längerer Sätze noch unsicher? Festigen Sie Ihre Grammatik systematisch, wenden Sie diese beim Sprechen und Schreiben an und bereiten Sie sich auf eine A2-Prüfung oder den Einstieg in B1 vor."}
   duration={"4 Wochen"}
-  schedule={"Montag, Mittwoch, Freitag · 12:00–13:30"}
+  schedule={"Montag, Mittwoch, Freitag · 10:00–11:30 Uhr (deutsche Zeit)"}
   units={"24 UE à 45 Minuten"}
   price={"155 € inkl. 19 % MwSt."}
   purposeTitle={"A2 gezielt festigen"}

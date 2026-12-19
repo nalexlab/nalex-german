@@ -11,7 +11,7 @@ Luhnenstraße 7
 Germany
 
 Email: info@nalex-german.de
-Telephone: 0511 901223702
+Telephone: +49 511 901223702
 Website: https://nalex-german.de
 
 If you have any questions or concerns regarding data protection, you are welcome to contact us at any time using the email address stated above.
@@ -114,6 +114,12 @@ The legal basis for processing data transmitted in the course of an email is Art
 We would like to point out that the transmission of data via email over the internet cannot be fully protected against access by third parties. We therefore recommend an alternative means of communication for the transmission of particularly sensitive information.
 
 Data collected in connection with email communication will be deleted as soon as its storage is no longer necessary, or its processing will be restricted where statutory retention obligations apply.
+
+### Contact via WhatsApp (optional)
+
+You may also contact us via WhatsApp. When you select the WhatsApp link, you leave our Website and open the external service. No WhatsApp widget is embedded on our Website. WhatsApp's processing of data is described in the [WhatsApp Privacy Policy](https://www.whatsapp.com/legal/privacy-policy-eea).
+
+If you send us a message via WhatsApp, we process your telephone number, your name if provided, and the messages you send us to respond to your enquiry. Our processing follows the communication purposes, legal bases and retention rules described above. You can alternatively contact us by email or telephone.
 
 ## 10. Course Bookings
 

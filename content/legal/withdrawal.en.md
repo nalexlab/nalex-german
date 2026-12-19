@@ -11,7 +11,7 @@ Luhnenstraße 7
 Germany
 
 Email: info@nalex-german.de  
-Telephone: 0511 901223702  
+Telephone: +49 511 901223702  
 Website: https://nalex-german.de
 
 ## Right of Withdrawal
@@ -28,7 +28,7 @@ Luhnenstraße 7
 30559 Hannover  
 Germany  
 Email: info@nalex-german.de  
-Telephone: 0511 901223702
+Telephone: +49 511 901223702
 
 of your decision to withdraw from this contract by means of a clear statement, for example a letter sent by post or an email.
 

@@ -1,6 +1,6 @@
 export function SiteStructuredData() {
   const data = [
-    { "@context": "https://schema.org", "@type": "Organization", name: "NALEX LAB", legalName: "Tatiana Beckmann", url: "https://www.nalex-german.de", email: "info@nalex-german.de", telephone: "0511 901223702", address: { "@type": "PostalAddress", streetAddress: "Luhnenstraße 7", postalCode: "30559", addressLocality: "Hannover", addressCountry: "DE" } },
+    { "@context": "https://schema.org", "@type": "Organization", name: "NALEX LAB", legalName: "Tatiana Beckmann", url: "https://www.nalex-german.de", email: "info@nalex-german.de", telephone: "+49511901223702", address: { "@type": "PostalAddress", streetAddress: "Luhnenstraße 7", postalCode: "30559", addressLocality: "Hannover", addressCountry: "DE" } },
     { "@context": "https://schema.org", "@type": "WebSite", name: "NALEX LAB", url: "https://www.nalex-german.de" },
   ];
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;

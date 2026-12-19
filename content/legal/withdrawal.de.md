@@ -11,7 +11,7 @@ Luhnenstraße 7
 Deutschland
 
 E-Mail: info@nalex-german.de  
-Telefon: 0511 901223702  
+Telefon: +49 511 901223702  
 Website: https://nalex-german.de
 
 ## Widerrufsrecht
@@ -28,7 +28,7 @@ Luhnenstraße 7
 30559 Hannover  
 Deutschland  
 E-Mail: info@nalex-german.de  
-Telefon: 0511 901223702
+Telefon: +49 511 901223702
 
 mittels einer eindeutigen Erklärung, beispielsweise durch einen mit der Post versandten Brief oder eine E-Mail, über Ihren Entschluss informieren, diesen Vertrag zu widerrufen.
 

@@ -11,7 +11,7 @@ Luhnenstraße 7
 Deutschland
 
 E-Mail: info@nalex-german.de
-Telefon: 0511 901223702
+Telefon: +49 511 901223702
 Website: https://nalex-german.de
 
 Für Fragen und Anliegen zum Datenschutz können Sie sich jederzeit unter der oben genannten E-Mail-Adresse an uns wenden.
@@ -114,6 +114,12 @@ Die Rechtsgrundlage für die Verarbeitung der im Zuge einer E-Mail übermittelte
 Wir weisen darauf hin, dass die Übertragung von Daten per E-Mail im Internet nicht vollständig vor dem Zugriff durch Dritte geschützt werden kann. Für die Vertraulichkeit besonders sensibler Informationen empfehlen wir daher einen anderen Kommunikationsweg.
 
 Die im Zusammenhang mit der E-Mail-Kommunikation erhobenen Daten löschen wir, sobald deren Speicherung nicht mehr erforderlich ist, oder schränken die Verarbeitung ein, falls gesetzliche Aufbewahrungspflichten bestehen.
+
+### Kontakt über WhatsApp (optional)
+
+Sie können uns auch über WhatsApp kontaktieren. Beim Anklicken des WhatsApp-Links verlassen Sie unsere Website und öffnen den externen Dienst. Ein WhatsApp-Plugin ist nicht eingebunden. Für die Datenverarbeitung durch WhatsApp gelten die [Datenschutzinformationen von WhatsApp](https://www.whatsapp.com/legal/privacy-policy-eea).
+
+Wenn Sie uns eine Nachricht über WhatsApp senden, verarbeiten wir Ihre Telefonnummer, gegebenenfalls Ihren Namen und die von Ihnen übermittelten Nachrichten zur Bearbeitung Ihrer Anfrage. Dabei gelten für unsere Verarbeitung die oben beschriebenen Zwecke, Rechtsgrundlagen und Aufbewahrungsregeln für die Kommunikation. Sie können uns alternativ per E-Mail oder telefonisch kontaktieren.
 
 ## 10. Kursbuchungen
 

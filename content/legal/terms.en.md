@@ -11,7 +11,7 @@ NALEX LAB
 Luhnenstraße 7  
 30559 Hannover  
 Germany  
-Telephone: 0511 901223702  
+Telephone: +49 511 901223702  
 Email: info@nalex-german.de  
 Website: https://nalex-german.de
 

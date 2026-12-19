@@ -9,7 +9,7 @@ export default function A2Refresher(){return <SpecialFormatPage
   title={"A2+ Refresher & Exam Preparation"}
   intro={"You have already studied German at A2 level but still feel unsure about verb forms or building longer sentences? Consolidate your grammar systematically, apply it in speaking and writing, and prepare for an A2 exam or your next course at B1."}
   duration={"4 weeks"}
-  schedule={"Monday, Wednesday, Friday · 12:00–13:30"}
+  schedule={"Monday, Wednesday, Friday · 10:00–11:30 (German time)"}
   units={"24 units of 45 minutes"}
   price={"€155 incl. 19% VAT"}
   purposeTitle={"Consolidate A2 German"}

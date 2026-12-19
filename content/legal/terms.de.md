@@ -1,6 +1,6 @@
 # Allgemeine Geschäftsbedingungen (AGB)
 
-Stand: November 2026
+Stand: Dezember 2026
 
 ## 1. Anbieter und Geltungsbereich
 
@@ -35,11 +35,11 @@ Nach verbindlicher Buchungsbestätigung gelten die vereinbarten Termine. Muss NA
 
 ### 2.3 B1+ Konversation mit flexiblem Einstieg
 
-B1+ Konversation findet samstags von 11:00 bis 12:30 Uhr online statt. Der Einstieg ist nach Anmeldung und Verfügbarkeit an einem Samstag möglich. Die Buchung umfasst vier aufeinanderfolgende Samstage mit insgesamt acht Unterrichtseinheiten à 45 Minuten. Die vier Unterrichtstermine müssen unmittelbar aufeinanderfolgende Samstage sein. Eine freie Auswahl einzelner Termine oder deren beliebige Verteilung auf verschiedene Wochen ist ausgeschlossen. Die Kursgebühr beträgt 49 Euro einschließlich der ausgewiesenen Materialien. Der erste Unterrichtstermin wird vor Vertragsschluss bestätigt. Die Buchung endet nach dem vierten vereinbarten Termin ohne automatische Verlängerung. Weitere vier Wochen erfordern eine neue Buchung.
+B1+ Konversation findet samstags von 11:00 bis 12:30 Uhr online statt. Der Einstieg ist nach Anmeldung und Verfügbarkeit an einem Samstag möglich. Die Buchung umfasst vier aufeinanderfolgende Samstage mit insgesamt acht Unterrichtseinheiten à 45 Minuten. Die vier Unterrichtstermine müssen unmittelbar aufeinanderfolgende Samstage sein. Eine freie Auswahl einzelner Termine oder deren beliebige Verteilung auf verschiedene Wochen ist ausgeschlossen. Für Kursstarts ab dem 1. Januar 2027 beträgt die Kursgebühr 59 Euro inkl. 19 % MwSt. und einschließlich der ausgewiesenen Materialien. Für bereits vereinbarte Buchungen gilt der bestätigte Gesamtpreis. Der erste Unterrichtstermin wird vor Vertragsschluss bestätigt. Die Buchung endet nach dem vierten vereinbarten Termin ohne automatische Verlängerung. Weitere vier Wochen erfordern eine neue Buchung.
 
 ### 2.4 Technisches Deutsch im Einzeltraining
 
-Das individuelle Online-Fachsprachtraining richtet sich an Ingenieure und technische Fachkräfte. Es umfasst zwölf Unterrichtseinheiten à 45 Minuten in sechs Terminen à 90 Minuten, grundsätzlich einmal wöchentlich über sechs Wochen. Beginn und Termine werden vor Vertragsschluss individuell vereinbart. Die Lernschwerpunkte werden entsprechend dem technischen Berufsfeld und den vereinbarten sprachlichen Zielen bestimmt. Der Gesamtpreis beträgt 499 Euro einschließlich der Unterrichtsmaterialien. Das Paket endet nach Erbringung der vereinbarten Unterrichtsleistung; es verlängert sich nicht automatisch.
+Das individuelle Online-Fachsprachtraining richtet sich an Ingenieure und technische Fachkräfte. Es umfasst zwölf Unterrichtseinheiten à 45 Minuten in sechs Terminen à 90 Minuten, grundsätzlich einmal wöchentlich über sechs Wochen. Beginn und Termine werden vor Vertragsschluss individuell vereinbart. Die Lernschwerpunkte werden entsprechend dem technischen Berufsfeld und den vereinbarten sprachlichen Zielen bestimmt. Für Trainingsstarts ab dem 1. Januar 2027 beträgt der Gesamtpreis 599 Euro inkl. 19 % MwSt. und einschließlich der Unterrichtsmaterialien. Für bereits vereinbarte Buchungen gilt der bestätigte Gesamtpreis. Das Paket endet nach Erbringung der vereinbarten Unterrichtsleistung; es verlängert sich nicht automatisch.
 
 ### 2.5 Sonstige Kursformate
 

@@ -378,3 +378,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .mobile-book { display:none; }
 @media (max-width:640px) { .head-inner nav .mobile-book { display:block; } }
 .consent a { color:var(--brand); text-decoration:underline; }
+
+/* Avoid a Tailwind utility collision while retaining keyboard focus. */
+.outline:not(:focus-visible) { outline: none; }

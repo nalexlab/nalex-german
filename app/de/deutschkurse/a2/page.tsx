@@ -1,25 +1,16 @@
-import SpecialFormatPage from "@/components/SpecialFormatPage";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 import { pageMetadata } from "@/lib/seo";
+import { CourseStructuredData } from "@/components/StructuredData";
 
-export const metadata=pageMetadata({"path":"/de/deutschkurse/a2","locale":"de","title":"A2 Deutsch Vertiefung & Prüfungsvorbereitung online","description":"A2+ Vertiefung und Goethe-A2-Prüfungsvorbereitung online: Grammatik, Hören, Lesen, Schreiben und Sprechen. 4 Wochen, 24 UE, 155 € inkl. 19 % MwSt., Grammatikbuch und Materialien."});
+export const metadata = pageMetadata({"path": "/de/deutschkurse/a2", "locale": "de", "title": "A2 Deutsch Vertiefung & Prüfungsvorbereitung online", "description": "A2+ Vertiefung und A2-Prüfungsvorbereitung online: Grammatik, Hören, Lesen, Schreiben und Sprechen. 4 Wochen, 24 UE, 155 € inkl. 19 % MwSt., Grammatikbuch und Materialien."});
 
-export default function A2Vertiefung(){return <SpecialFormatPage
-  locale={"de"}
-  eyebrow={"A2+ · Online"}
-  title={"A2+ Vertiefung & Prüfungsvorbereitung"}
-  intro={"Sie haben bereits Deutsch auf A2-Niveau gelernt, sind aber bei den Verbformen oder beim Bilden längerer Sätze noch unsicher? Festigen Sie Ihre Grammatik systematisch, wenden Sie diese beim Sprechen und Schreiben an und bereiten Sie sich auf eine A2-Prüfung oder den Einstieg in B1 vor."}
-  duration={"4 Wochen"}
-  schedule={"Montag, Mittwoch, Freitag · 10:00–11:30 Uhr (deutsche Zeit)"}
-  units={"24 UE à 45 Minuten"}
-  price={"155 € inkl. 19 % MwSt."}
-  purposeTitle={"A2 gezielt festigen"}
-  purpose={"Festigen Sie Ihre A2-Grammatik mit unserer Lernmethode für unregelmäßige Verben und Nebensätze. Wenden Sie das Gelernte mündlich und schriftlich an."}
-  boundary={"Voraussetzung sind vorhandene A2-Kenntnisse. Der Kurs dient der Vertiefung und Vorbereitung auf eine externe A2-Prüfung; die Prüfung selbst und etwaige Prüfungsgebühren sind nicht enthalten. Auch zur Vorbereitung auf B1 geeignet."}
-  audienceTitle={"A2-Prüfung vorbereiten"}
-  audience={"Trainieren Sie Hören, Lesen, Schreiben und Sprechen anhand von Aufgabenformaten des Goethe-Zertifikats A2, einschließlich Prüfungssimulation und individueller Fehleranalyse."}
-  contentTitle={"Der Schwerpunkt"}
-  content={["Unregelmäßige Verben mit einer eigens entwickelten Lernmethode systematisch lernen und anwenden.","Nebensätze bilden und unterschiedliche Nebensatzarten sicher verwenden.","Grammatische Strukturen durch eigene Sätze, Gespräche und gezielte Übungen festigen.","Hören, Lesen, Schreiben und Sprechen für die A2-Prüfung trainieren.","Prüfungssimulation und individuelle Fehleranalyse."]}
-  included={["Materialien inklusive","Ein Grammatikbuch eines renommierten Verlags ist im Kurspreis enthalten. Sie erhalten ein eigenes Exemplar, mit dem Sie während des Kurses arbeiten und anschließend weiterlernen können."]}
-  emphasizeIncluded={true}
-  schema={{"name":"A2+ Vertiefung & Prüfungsvorbereitung","description":"A2+ Vertiefung und Goethe-A2-Prüfungsvorbereitung online: Grammatik, Hören, Lesen, Schreiben und Sprechen. 4 Wochen, 24 UE, 155 € inkl. 19 % MwSt., Grammatikbuch und Materialien.","price":"155","url":"/de/deutschkurse/a2","workload":"24 UE à 45 Minuten"}}
-/>;}
+export default function Page() {
+  return <>
+    <CourseStructuredData locale={"de"} name={"A2+ Vertiefung & Prüfungsvorbereitung"} description={"A2+ Vertiefung und A2-Prüfungsvorbereitung online: Grammatik, Hören, Lesen, Schreiben und Sprechen. 4 Wochen, 24 UE, 155 € inkl. 19 % MwSt., Grammatikbuch und Materialien."} price={"155"} url={"/de/deutschkurse/a2"} workload={"24 UE à 45 Minuten"} />
+    <a className={"skip"} href={"#main"}>{"Zum Inhalt"}</a>
+    <Navbar locale="de" />
+    <main id={"main"}><section className={"course-hero"}><div className={"container breadcrumbs"}><a href={"/de"}>{"Kurse"}</a><span>{" / "}</span><span>{"A2+ Vertiefung & Prüfungsvorbereitung"}</span></div><div className={"container detail-grid"}><div className={"detail-intro"}><div className={"detail-heading"}><p className={"kicker"}>{"A2+ · Online"}</p><h1>{"A2+ Vertiefung & Prüfungsvorbereitung"}</h1></div><div className={"detail-message"}><p className={"detail-lead"}>{"Sie haben bereits Deutsch auf A2-Niveau gelernt, sind aber bei den Verbformen oder beim Bilden längerer Sätze noch unsicher? Festigen Sie Ihre Grammatik systematisch, wenden Sie diese beim Sprechen und Schreiben an und bereiten Sie sich auf eine A2-Prüfung oder den Einstieg in B1 vor."}</p><div className={"actions"}><a className={"primary"} href={"/de/buchung"}>{"Termine ansehen"}</a><a className={"secondary"} href={"/de"}>{"Alle Formate"}</a></div></div></div><aside className={"course-summary"}><div className={"summary-price"}><p className={"price"}>{"155 €"}<small>{"inkl. 19 % MwSt."}</small></p></div><dl><div className={"fact-row"}><dt>{"Dauer"}</dt><dd>{"4 Wochen"}</dd></div><div className={"fact-row"}><dt>{"Zeiten"}</dt><dd>{"Montag, Mittwoch, Freitag · 10:00–11:30 Uhr (deutsche Zeit)"}</dd></div><div className={"fact-row"}><dt>{"Unterricht"}</dt><dd>{"24 UE à 45 Minuten"}</dd></div></dl><div className={"summary-included"}><strong>{"Inklusive"}</strong><ul><li>{"Materialien inklusive"}</li><li>{"Ein Grammatikbuch eines renommierten Verlags ist im Kurspreis enthalten. Sie erhalten ein eigenes Exemplar, mit dem Sie während des Kurses arbeiten und anschließend weiterlernen können."}</li></ul></div><a className={"primary full"} href={"/de/buchung"}>{"Termine ansehen"}</a></aside></div></section><section className={"container curriculum"}><div className={"section-heading"}><h2>{"Das lernen und trainieren Sie"}</h2></div><div className={"curriculum-grid"}><div className={"learning-items"}><article className={"learning-item"}><h3>{"A2 gezielt festigen"}</h3><p>{"Festigen Sie Ihre A2-Grammatik mit unserer Lernmethode für unregelmäßige Verben und Nebensätze. Wenden Sie das Gelernte mündlich und schriftlich an."}</p></article><article className={"learning-item"}><h3>{"A2-Prüfung vorbereiten"}</h3><p>{"Trainieren Sie Hören, Lesen, Schreiben und Sprechen anhand von typischen Aufgabenformaten einer A2-Prüfung, einschließlich Prüfungssimulation und individueller Fehleranalyse."}</p></article><article className={"learning-item"}><h3>{"Der Schwerpunkt"}</h3><ul className={"learning-list"}><li>{"Unregelmäßige Verben mit einer eigens entwickelten Lernmethode systematisch lernen und anwenden."}</li><li>{"Nebensätze bilden und unterschiedliche Nebensatzarten sicher verwenden."}</li><li>{"Grammatische Strukturen durch eigene Sätze, Gespräche und gezielte Übungen festigen."}</li><li>{"Hören, Lesen, Schreiben und Sprechen für die A2-Prüfung trainieren."}</li><li>{"Prüfungssimulation und individuelle Fehleranalyse."}</li></ul></article></div></div><p className={"boundary"}>{"Voraussetzung sind vorhandene A2-Kenntnisse. Der Kurs dient der Vertiefung und Vorbereitung auf eine externe A2-Prüfung; die Prüfung selbst und etwaige Prüfungsgebühren sind nicht enthalten. Auch zur Vorbereitung auf B1 geeignet."}</p></section><section className={"container next-step"}><h2>{"Nächsten Termin auswählen"}</h2><a className={"primary"} href={"/de/buchung"}>{"Kurse & Termine"}</a></section></main>
+    <Footer locale="de" />
+  </>;
+}

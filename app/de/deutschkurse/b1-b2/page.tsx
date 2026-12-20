@@ -1,24 +1,16 @@
-import SpecialFormatPage from "@/components/SpecialFormatPage";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 import { pageMetadata } from "@/lib/seo";
+import { CourseStructuredData } from "@/components/StructuredData";
 
-export const metadata=pageMetadata({"path":"/de/deutschkurse/b1-b2","locale":"de","title":"B1 Deutsch Konversation & mündliche Prüfungsvorbereitung online","description":"B1+ Konversation und mündliche Goethe-B1-Prüfungsvorbereitung online: vier Samstage, 12 UE, 89 € inkl. 19 % MwSt., Prüfungssimulation und individuelles Feedback."});
+export const metadata = pageMetadata({"path": "/de/deutschkurse/b1-b2", "locale": "de", "title": "B1 Deutsch Konversation & mündliche Prüfungsvorbereitung online", "description": "B1 Sprechtraining und mündliche B1-Prüfungsvorbereitung online: vier Samstage, 12 UE, 89 € inkl. 19 % MwSt., Prüfungssimulation und individuelles Feedback."});
 
-export default function B1Konversation(){return <SpecialFormatPage
-  locale={"de"}
-  eyebrow={"B1+ · Online"}
-  title={"B1+ Konversation & Prüfungstraining"}
-  intro={"Sprechen Sie sicherer Deutsch und bereiten Sie sich gezielt auf das mündliche Modul des Goethe-Zertifikats B1 vor. Trainieren Sie freies Sprechen, strukturierte Antworten und spontane Reaktionen an vier Samstagen mit individuellem Feedback."}
-  duration={"4 Wochen"}
-  schedule={"4 aufeinanderfolgende Samstage · 11:00–13:15 Uhr (deutsche Zeit)"}
-  units={"12 UE à 45 Minuten"}
-  price={"89 € inkl. 19 % MwSt."}
-  purposeTitle={"Sicherer Deutsch sprechen"}
-  purpose={"Trainieren Sie aktive Konversation, aktivieren Sie Ihren Wortschatz, äußern Sie Ihre Meinung und reagieren Sie spontan. Gezielte Korrekturen helfen Ihnen, Deutsch sicherer anzuwenden."}
-  boundary={"Gezielte Vorbereitung auf das mündliche B1-Prüfungsmodul – kein vollständiger B1-Kurs und keine Vorbereitung auf sämtliche Prüfungsmodule. Die externe Prüfung selbst und etwaige Prüfungsgebühren sind nicht enthalten. Das Paket umfasst vier aufeinanderfolgende Samstage ohne automatische Verlängerung."}
-  audienceTitle={"Für wen ist das Training?"}
-  audience={"Für Lernende mit vorhandenen B1-Kenntnissen, die ihre mündliche Kommunikation verbessern oder sich auf die B1-Sprechprüfung vorbereiten möchten. Der Einstiegstermin wird nach Verfügbarkeit vor der Buchung vereinbart."}
-  contentTitle={"Vier Termine"}
-  content={["Termin 1: Gemeinsam planen, Vorschläge machen und diskutieren.","Termin 2: Ein Thema strukturiert präsentieren.","Termin 3: Fragen beantworten und auf Gesprächspartner reagieren.","Termin 4: Mündliche Prüfungssimulation mit individuellem Feedback."]}
-  included={["Unterrichtsmaterialien inklusive"]}
-  schema={{"name":"B1+ Konversation & Prüfungstraining","description":"B1+ Konversation und mündliche Goethe-B1-Prüfungsvorbereitung online: vier Samstage, 12 UE, 89 € inkl. 19 % MwSt., Prüfungssimulation und individuelles Feedback.","price":"89","url":"/de/deutschkurse/b1-b2","workload":"12 UE à 45 Minuten"}}
-/>;}
+export default function Page() {
+  return <>
+    <CourseStructuredData locale={"de"} name={"B1 Sprechtraining & mündliche Prüfungsvorbereitung"} description={"B1 Sprechtraining und mündliche B1-Prüfungsvorbereitung online: vier Samstage, 12 UE, 89 € inkl. 19 % MwSt., Prüfungssimulation und individuelles Feedback."} price={"89"} url={"/de/deutschkurse/b1-b2"} workload={"12 UE à 45 Minuten"} />
+    <a className={"skip"} href={"#main"}>{"Zum Inhalt"}</a>
+    <Navbar locale="de" />
+    <main id={"main"}><section className={"course-hero"}><div className={"container breadcrumbs"}><a href={"/de"}>{"Kurse"}</a><span>{" / "}</span><span>{"B1 Sprechtraining & mündliche Prüfungsvorbereitung"}</span></div><div className={"container detail-grid"}><div className={"detail-intro"}><div className={"detail-heading"}><p className={"kicker"}>{"B1 · Online"}</p><h1>{"B1 Sprechtraining & mündliche Prüfungsvorbereitung"}</h1></div><div className={"detail-message"}><p className={"detail-lead"}>{"Sprechen Sie sicherer Deutsch und bereiten Sie sich gezielt auf die mündliche B1-Prüfung vor. Trainieren Sie freies Sprechen, strukturierte Antworten und spontane Reaktionen an vier Samstagen mit individuellem Feedback."}</p><div className={"actions"}><a className={"primary"} href={"/de/buchung"}>{"Termine ansehen"}</a><a className={"secondary"} href={"/de"}>{"Alle Formate"}</a></div></div></div><aside className={"course-summary"}><div className={"summary-price"}><p className={"price"}>{"89 €"}<small>{"inkl. 19 % MwSt."}</small></p></div><dl><div className={"fact-row"}><dt>{"Dauer"}</dt><dd>{"4 Wochen"}</dd></div><div className={"fact-row"}><dt>{"Zeiten"}</dt><dd>{"4 aufeinanderfolgende Samstage · 11:00–13:15 Uhr (deutsche Zeit)"}</dd></div><div className={"fact-row"}><dt>{"Unterricht"}</dt><dd>{"12 UE à 45 Minuten"}</dd></div></dl><div className={"summary-included"}><strong>{"Inklusive"}</strong><ul><li>{"Unterrichtsmaterialien inklusive"}</li></ul></div><a className={"primary full"} href={"/de/buchung"}>{"Termine ansehen"}</a></aside></div></section><section className={"container curriculum"}><div className={"section-heading"}><h2>{"Das lernen und trainieren Sie"}</h2></div><div className={"curriculum-grid"}><div className={"learning-items"}><article className={"learning-item"}><h3>{"Sicherer Deutsch sprechen"}</h3><p>{"Trainieren Sie aktive Konversation, aktivieren Sie Ihren Wortschatz, äußern Sie Ihre Meinung und reagieren Sie spontan. Gezielte Korrekturen helfen Ihnen, Deutsch sicherer anzuwenden."}</p></article><article className={"learning-item"}><h3>{"Für wen ist das Training?"}</h3><p>{"Für Lernende mit vorhandenen B1-Kenntnissen, die ihre mündliche Kommunikation verbessern oder sich auf die B1-Sprechprüfung vorbereiten möchten. Der Einstiegstermin wird nach Verfügbarkeit vor der Buchung vereinbart."}</p></article><article className={"learning-item"}><h3>{"Vier Termine"}</h3><ul className={"learning-list"}><li>{"Termin 1: Gemeinsam planen, Vorschläge machen und diskutieren."}</li><li>{"Termin 2: Ein Thema strukturiert präsentieren."}</li><li>{"Termin 3: Fragen beantworten und auf Gesprächspartner reagieren."}</li><li>{"Termin 4: Mündliche Prüfungssimulation mit individuellem Feedback."}</li></ul></article></div></div><p className={"boundary"}>{"Gezielte Vorbereitung auf das mündliche B1-Prüfungsmodul – kein vollständiger B1-Kurs und keine Vorbereitung auf sämtliche Prüfungsmodule. Die externe Prüfung selbst und etwaige Prüfungsgebühren sind nicht enthalten. Das Paket umfasst vier aufeinanderfolgende Samstage ohne automatische Verlängerung."}</p></section><section className={"container next-step"}><h2>{"Nächsten Termin auswählen"}</h2><a className={"primary"} href={"/de/buchung"}>{"Kurse & Termine"}</a></section></main>
+    <Footer locale="de" />
+  </>;
+}

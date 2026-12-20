@@ -33,9 +33,9 @@ Bei Gruppenkursen mit festem Beginn ergeben sich Unterrichtsumfang, Termine, Kur
 
 Nach verbindlicher Buchungsbestätigung gelten die vereinbarten Termine. Muss NALEX einen bestätigten Kurs absagen oder eine vereinbarte Leistung ausfallen lassen, bleiben die gesetzlichen Ansprüche der Kunden, insbesondere auf Erstattung nicht erbrachter Leistungen, unberührt. Ein Ersatztermin wird nur im gegenseitigen Einvernehmen verbindlich.
 
-### 2.3 B1+ Konversation und mündliches Prüfungstraining
+### 2.3 B1 Sprechtraining und mündliche Prüfungsvorbereitung
 
-B1+ Konversation und mündliches Prüfungstraining findet samstags von 11:00 bis 13:15 Uhr online statt. Der Einstiegstermin wird nach Anmeldung und Verfügbarkeit vor Vertragsschluss vereinbart. Die Buchung umfasst vier aufeinanderfolgende Samstage mit insgesamt zwölf Unterrichtseinheiten à 45 Minuten. Die vier Unterrichtstermine müssen unmittelbar aufeinanderfolgende Samstage sein. Eine freie Auswahl einzelner Termine oder deren beliebige Verteilung auf verschiedene Wochen ist ausgeschlossen. Die Kursgebühr beträgt 89 Euro inkl. 19 % MwSt. und einschließlich der ausgewiesenen Materialien. Für bereits vereinbarte Buchungen gilt der bestätigte Gesamtpreis. Der erste Unterrichtstermin wird vor Vertragsschluss bestätigt. Die Buchung endet nach dem vierten vereinbarten Termin ohne automatische Verlängerung. Weitere vier Wochen erfordern eine neue Buchung.
+B1 Sprechtraining und mündliche Prüfungsvorbereitung findet samstags von 11:00 bis 13:15 Uhr online statt. Der Einstiegstermin wird nach Anmeldung und Verfügbarkeit vor Vertragsschluss vereinbart. Die Buchung umfasst vier aufeinanderfolgende Samstage mit insgesamt zwölf Unterrichtseinheiten à 45 Minuten. Die vier Unterrichtstermine müssen unmittelbar aufeinanderfolgende Samstage sein. Eine freie Auswahl einzelner Termine oder deren beliebige Verteilung auf verschiedene Wochen ist ausgeschlossen. Die Kursgebühr beträgt 89 Euro inkl. 19 % MwSt. und einschließlich der ausgewiesenen Materialien. Für bereits vereinbarte Buchungen gilt der bestätigte Gesamtpreis. Der erste Unterrichtstermin wird vor Vertragsschluss bestätigt. Die Buchung endet nach dem vierten vereinbarten Termin ohne automatische Verlängerung. Weitere vier Wochen erfordern eine neue Buchung.
 
 ### 2.4 Technisches Deutsch im Einzeltraining
 
@@ -95,7 +95,7 @@ Verbrauchern steht, soweit gesetzlich vorgesehen, ein Widerrufsrecht gemäß der
 
 ### 6.2 Freiwillige Stornierung von Gruppenkursen
 
-Eine bestätigte Buchung eines Gruppenkurses kann bis spätestens sieben Kalendertage vor dem individuell bestätigten ersten Unterrichtstermin kostenfrei storniert werden. Bereits gezahlte Kursgebühren werden vollständig erstattet. Dies gilt auch für B1+ Konversation und mündliches Prüfungstraining; maßgeblich ist der bestätigte erste Samstag. Bei einer späteren Stornierung besteht kein zusätzliches vertragliches Recht auf kostenfreie Stornierung. Gesetzliche Rechte bleiben unberührt. Eine Umbuchung kann individuell vereinbart werden.
+Eine bestätigte Buchung eines Gruppenkurses kann bis spätestens sieben Kalendertage vor dem individuell bestätigten ersten Unterrichtstermin kostenfrei storniert werden. Bereits gezahlte Kursgebühren werden vollständig erstattet. Dies gilt auch für B1 Sprechtraining und mündliche Prüfungsvorbereitung; maßgeblich ist der bestätigte erste Samstag. Bei einer späteren Stornierung besteht kein zusätzliches vertragliches Recht auf kostenfreie Stornierung. Gesetzliche Rechte bleiben unberührt. Eine Umbuchung kann individuell vereinbart werden.
 
 ### 6.3 Terminverschiebung beim Einzeltraining
 

@@ -1,37 +1,28 @@
 "use client";
-
-import Link from "next/link";
-import { Menu, X } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useState, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { localizedPath, type Locale } from "@/lib/locale-routes";
 
-const englishLinks = [
-  ["Home", "/"], ["A2+ Refresher", "/german-courses/a2"], ["B1+ Speaking", "/german-courses/b1-b2"],
-  ["Technical German", "/professional-german/technical-german"], ["About", "/#about"], ["Contact", "/#contact"],
-];
-const germanLinks = [
-  ["Start", "/de"], ["A2+ Vertiefung", "/de/deutschkurse/a2"], ["B1+ Sprechtraining", "/de/deutschkurse/b1-b2"],
-  ["Technisches Deutsch", "/de/deutsch-fuer-den-beruf/technisches-deutsch"], ["Über NALEX", "/de#about"], ["Kontakt", "/de#contact"],
-];
+const links = {
+  de: [["Start","/de"],["A2+ Vertiefung","/de/deutschkurse/a2"],["B1 Sprechtraining","/de/deutschkurse/b1-b2"],["Technisches Deutsch","/de/deutsch-fuer-den-beruf/technisches-deutsch"],["Über NALEX","/de#about"],["Kontakt","/de#contact"]],
+  en: [["Home","/"],["A2+ Refresher","/german-courses/a2"],["B1 Speaking","/german-courses/b1-b2"],["Technical German","/professional-german/technical-german"],["About","/#about"],["Contact","/#contact"]],
+};
 
-export default function Navbar({ locale = "en" }: { locale?: Locale }) {
+export default function Navbar({locale = "en"}: {locale?: Locale}) {
+  const de = locale === "de";
+  const path = usePathname();
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
-  const pathname = usePathname();
-  const otherLocale = locale === "en" ? "de" : "en";
-  const switchHref = `${localizedPath(pathname, otherLocale)}${query ? `?${query}` : ""}`;
-  const links = locale === "en" ? englishLinks : germanLinks;
-  const coursesLabel = locale === "en" ? "Dates & Prices" : "Termine & Preise";
-
-  useEffect(() => setQuery(window.location.search.slice(1)), []);
-
-  return <header className="sticky top-0 z-50 border-b border-slate-100 bg-white/90 backdrop-blur">
-    <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 lg:px-8">
-      <Link href={locale === "en" ? "/" : "/de"} className="flex items-center gap-2 font-bold tracking-normal"><span className="grid h-8 w-8 place-items-center rounded-lg bg-cobalt text-lg text-white">N</span><span>NALEX <i className="font-normal not-italic text-slate-400">LAB</i></span></Link>
-      <nav className="hidden items-center gap-5 text-[13px] font-semibold lg:flex">{links.map(([label, href]) => <Link key={label} href={href} className="whitespace-nowrap transition hover:text-cobalt">{label}</Link>)}<Link href={locale === "en" ? "/booking" : "/de/buchung"} className="ml-1 rounded-full bg-ink px-4 py-2.5 text-white transition hover:bg-cobalt">{coursesLabel}</Link><Link href={switchHref} className="whitespace-nowrap text-cobalt">{locale === "en" ? "DE" : "EN"}</Link></nav>
-      <button className="lg:hidden" aria-label="Open menu" onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button>
-    </div>
-    {open && <div className="border-t border-slate-100 bg-white px-5 pb-5 lg:hidden">{links.map(([label, href]) => <Link key={label} href={href} onClick={() => setOpen(false)} className="block border-b border-slate-100 py-4 font-medium">{label}</Link>)}<Link href={locale === "en" ? "/booking" : "/de/buchung"} className="mt-4 block rounded-xl bg-ink p-3 text-center font-semibold text-white">{coursesLabel}</Link><Link href={switchHref} onClick={() => setOpen(false)} className="mt-3 block text-center font-bold text-cobalt">{locale === "en" ? "Deutsch" : "English"}</Link></div>}
-  </header>;
+  useEffect(() => { setQuery(window.location.search); }, []);
+  const booking = de ? "/de/buchung" : "/booking";
+  const other = de ? "en" : "de";
+  const bookingLabel = de ? "Termine & Preise" : "Dates & Prices";
+  return <header className="header"><div className="container head-inner">
+    <a className="brand" href={de ? "/de" : "/"} aria-label="NALEX LAB"><strong>NALEX</strong><span>LAB</span></a>
+    <nav id="primary-nav" aria-label={de ? "Hauptnavigation" : "Main navigation"} className={open ? "open" : undefined}>
+      {links[locale].map(([label, href]) => <a key={href} href={href} aria-current={path === href ? "page" : undefined} onClick={() => setOpen(false)}>{label}</a>)}
+      <a className="mobile-book" href={booking} onClick={() => setOpen(false)}>{bookingLabel}</a>
+    </nav>
+    <div className="head-actions"><a className="nav-book" href={booking}>{bookingLabel}</a><a className="lang" href={localizedPath(path, other) + query} hrefLang={other} lang={other}>{other.toUpperCase()}</a><button type="button" className="menu-toggle" aria-expanded={open} aria-controls="primary-nav" onClick={() => setOpen(v => !v)}>{de ? "Menü" : "Menu"}</button></div>
+  </div></header>;
 }

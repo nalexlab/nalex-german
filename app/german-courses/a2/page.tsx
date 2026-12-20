@@ -1,25 +1,16 @@
-import SpecialFormatPage from "@/components/SpecialFormatPage";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 import { pageMetadata } from "@/lib/seo";
+import { CourseStructuredData } from "@/components/StructuredData";
 
-export const metadata=pageMetadata({"path":"/german-courses/a2","title":"Online A2 German Refresher & Exam Preparation","description":"A2+ German refresher and Goethe A2 exam preparation online: grammar, listening, reading, writing and speaking. 4 weeks, 24 lessons, €155 incl. 19% VAT, grammar book and materials."});
+export const metadata = pageMetadata({"path": "/german-courses/a2", "locale": "en", "title": "Online A2 German Refresher & Exam Preparation", "description": "A2+ German refresher and A2 exam preparation online: grammar, listening, reading, writing and speaking. 4 weeks, 24 lessons, €155 incl. 19% VAT, grammar book and materials."});
 
-export default function A2Refresher(){return <SpecialFormatPage
-  locale={"en"}
-  eyebrow={"A2+ · Online"}
-  title={"A2+ Refresher & Exam Preparation"}
-  intro={"You have already studied German at A2 level but still feel unsure about verb forms or building longer sentences? Consolidate your grammar systematically, apply it in speaking and writing, and prepare for an A2 exam or your next course at B1."}
-  duration={"4 weeks"}
-  schedule={"Monday, Wednesday, Friday · 10:00–11:30 (German time)"}
-  units={"24 units of 45 minutes"}
-  price={"€155 incl. 19% VAT"}
-  purposeTitle={"Consolidate A2 German"}
-  purpose={"Strengthen your A2 grammar using our learning method for irregular verbs and subordinate clauses. Apply what you learn in spoken and written exercises."}
-  boundary={"Existing A2 knowledge is required. This course consolidates A2 and provides preparation for an external A2 exam; the exam itself and any exam fees are not included. It also helps you prepare for B1."}
-  audienceTitle={"A2 exam preparation"}
-  audience={"Practise listening, reading, writing and speaking tasks based on the Goethe-Zertifikat A2 format, including an exam simulation and feedback on your individual errors."}
-  contentTitle={"The focus"}
-  content={["Learn and practise irregular verbs systematically using a specially developed learning method.","Build subordinate clauses and use different types of subordinate clauses confidently.","Strengthen grammar through your own sentences, conversations and focused exercises.","Practise all four exam skills: listening, reading, writing and speaking.","Exam simulation and individual error analysis."]}
-  included={["Materials included","A grammar book from an established publisher is included in the course price. You receive your own book to use during the course and keep afterwards."]}
-  emphasizeIncluded={true}
-  schema={{"name":"A2+ Refresher & Exam Preparation","description":"A2+ German refresher and Goethe A2 exam preparation online: grammar, listening, reading, writing and speaking. 4 weeks, 24 lessons, €155 incl. 19% VAT, grammar book and materials.","price":"155","url":"/german-courses/a2","workload":"24 units of 45 minutes"}}
-/>;}
+export default function Page() {
+  return <>
+    <CourseStructuredData locale={"en"} name={"A2+ Refresher & Exam Preparation"} description={"A2+ German refresher and A2 exam preparation online: grammar, listening, reading, writing and speaking. 4 weeks, 24 lessons, €155 incl. 19% VAT, grammar book and materials."} price={"155"} url={"/german-courses/a2"} workload={"24 units of 45 minutes"} />
+    <a className={"skip"} href={"#main"}>{"Skip to content"}</a>
+    <Navbar locale="en" />
+    <main id={"main"}><section className={"course-hero"}><div className={"container breadcrumbs"}><a href={"/"}>{"Courses"}</a><span>{" / "}</span><span>{"A2+ Refresher & Exam Preparation"}</span></div><div className={"container detail-grid"}><div className={"detail-intro"}><div className={"detail-heading"}><p className={"kicker"}>{"A2+ · Online"}</p><h1>{"A2+ Refresher & Exam Preparation"}</h1></div><div className={"detail-message"}><p className={"detail-lead"}>{"You have already studied German at A2 level but still feel unsure about verb forms or building longer sentences? Consolidate your grammar systematically, apply it in speaking and writing, and prepare for an A2 exam or your next course at B1."}</p><div className={"actions"}><a className={"primary"} href={"/booking"}>{"View dates"}</a><a className={"secondary"} href={"/"}>{"All formats"}</a></div></div></div><aside className={"course-summary"}><div className={"summary-price"}><p className={"price"}>{"€155"}<small>{"incl. 19% VAT"}</small></p></div><dl><div className={"fact-row"}><dt>{"Duration"}</dt><dd>{"4 weeks"}</dd></div><div className={"fact-row"}><dt>{"Schedule"}</dt><dd>{"Monday, Wednesday, Friday · 10:00–11:30 (German time)"}</dd></div><div className={"fact-row"}><dt>{"Tuition"}</dt><dd>{"24 units of 45 minutes"}</dd></div></dl><div className={"summary-included"}><strong>{"Included"}</strong><ul><li>{"Materials included"}</li><li>{"A grammar book from an established publisher is included in the course price. You receive your own book to use during the course and keep afterwards."}</li></ul></div><a className={"primary full"} href={"/booking"}>{"View dates"}</a></aside></div></section><section className={"container curriculum"}><div className={"section-heading"}><h2>{"What you will practise"}</h2></div><div className={"curriculum-grid"}><div className={"learning-items"}><article className={"learning-item"}><h3>{"Consolidate A2 German"}</h3><p>{"Strengthen your A2 grammar using our learning method for irregular verbs and subordinate clauses. Apply what you learn in spoken and written exercises."}</p></article><article className={"learning-item"}><h3>{"A2 exam preparation"}</h3><p>{"Practise listening, reading, writing and speaking tasks based on common A2 exam task formats, including an exam simulation and feedback on your individual errors."}</p></article><article className={"learning-item"}><h3>{"The focus"}</h3><ul className={"learning-list"}><li>{"Learn and practise irregular verbs systematically using a specially developed learning method."}</li><li>{"Build subordinate clauses and use different types of subordinate clauses confidently."}</li><li>{"Strengthen grammar through your own sentences, conversations and focused exercises."}</li><li>{"Practise all four exam skills: listening, reading, writing and speaking."}</li><li>{"Exam simulation and individual error analysis."}</li></ul></article></div></div><p className={"boundary"}>{"Existing A2 knowledge is required. This course consolidates A2 and provides preparation for an external A2 exam; the exam itself and any exam fees are not included. It also helps you prepare for B1."}</p></section><section className={"container next-step"}><h2>{"Choose your next date"}</h2><a className={"primary"} href={"/booking"}>{"Courses & dates"}</a></section></main>
+    <Footer locale="en" />
+  </>;
+}
